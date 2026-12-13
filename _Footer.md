@@ -49,9 +49,11 @@ PocketWatch v0.1.0 represents the initial functional Android prototype. The appl
 ## Developer Statement
 
 PocketWatch represents my continued development as a software engineer and computer science student. This project combines my professional technology experience with my interest in software development, education, and interactive learning.
-<img width="324" height="691" alt="image" src="https://github.com/user-attachments/assets/503deb45-67da-4bb9-85ab-2784e018b7a5" />
 
 
-<img width="324" height="691" alt="Pocketwatch_Questionare" src="https://github.com/user-attachments/assets/2de087e3-c529-4aa5-8bd3-9f794b3a96d9" />
 <img width="324" height="691" alt="PocketWatch_MainMenu" src="https://github.com/user-attachments/assets/6819a2be-1ff5-40fa-aaf4-7e6e2e193bb2" />
+<img width="324" height="691" alt="Pocketwatch_Questionare" src="https://github.com/user-attachments/assets/2de087e3-c529-4aa5-8bd3-9f794b3a96d9" />
 
+PocketWatch QR Code 
+(Settings will deny accessibility to game) In future models looking forward for approval with Googles Play Store   
+<img width="588" height="588" alt="Pasted image" src="https://github.com/user-attachments/assets/5ba4d75f-0dfc-4e2c-8306-ec095c56b6e2" />
